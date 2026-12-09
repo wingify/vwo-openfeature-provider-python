@@ -121,7 +121,7 @@ class PostDevelopCommand(develop):
 
 setup(
     name="vwo-openfeature-provider-python",
-    version="1.1.0",
+    version="1.2.0",
     description="VWO OpenFeature Provider Python",
     long_description=long_description,
     long_description_content_type="text/markdown",
@@ -129,6 +129,7 @@ setup(
     author_email="dev@wingify.com",
     url="https://github.com/wingify/vwo-openfeature-provider-python",
     license="Apache License 2.0",
+    python_requires=">=3.10",
     classifiers=[
         "Development Status :: 5 - Production/Stable",
         "Environment :: Web Environment",
@@ -136,9 +137,10 @@ setup(
         "License :: OSI Approved :: Apache Software License",
         "Operating System :: OS Independent",
         "Programming Language :: Python",
-        "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
     ],
     cmdclass={
         "develop": PostDevelopCommand,

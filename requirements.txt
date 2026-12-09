@@ -1,1 +1,1 @@
-openfeature-sdk==0.7.1
+openfeature-sdk==0.10.0
